@@ -1,0 +1,519 @@
+{
+  "mcpServers": {
+    "magic": {
+      "command": "npx",
+      "args": ["-y", "@21st-dev/magic@latest"],
+      "env": {
+        "API_KEY": "${MAGIC_API_KEY}"
+      }
+    },
+    "supabase": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server@latest"],
+      "env": {
+        "SUPABASE_URL": "${SUPABASE_URL}",
+        "SUPABASE_ANON_KEY": "${SUPABASE_ANON_KEY}",
+        "SUPABASE_SERVICE_ROLE_KEY": "${SUPABASE_SERVICE_ROLE_KEY}"
+      }
+    },
+    "stripe": {
+      "command": "npx",
+      "args": ["-y", "@stripe/mcp@latest"],
+      "env": {
+        "STRIPE_API_KEY": "${STRIPE_API_KEY}",
+        "STRIPE_WEBHOOK_SECRET": "${STRIPE_WEBHOOK_SECRET}"
+      }
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@github/github-mcp-server@latest"],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}",
+        "GITHUB_REPOSITORY": "${GITHUB_REPOSITORY}"
+      }
+    },
+    "postgres": {
+      "command": "npx",
+      "args": ["-y", "@supabase/postgres-mcp@latest"],
+      "env": {
+        "POSTGRES_CONNECTION_STRING": "${DATABASE_URL}"
+      }
+    },
+    "firebase": {
+      "command": "npx",
+      "args": ["-y", "@firebase/mcp@latest"],
+      "env": {
+        "FIREBASE_PROJECT_ID": "${FIREBASE_PROJECT_ID}",
+        "GOOGLE_APPLICATION_CREDENTIALS": "${GOOGLE_APPLICATION_CREDENTIALS}"
+      }
+    },
+    "google-analytics": {
+      "command": "npx",
+      "args": ["-y", "@google-analytics/mcp@latest"],
+      "env": {
+        "GA4_MEASUREMENT_ID": "${GA4_MEASUREMENT_ID}",
+        "GA4_SERVICE_ACCOUNT_KEY": "${GA4_SERVICE_ACCOUNT_KEY}"
+      }
+    },
+    "sendgrid": {
+      "command": "npx",
+      "args": ["-y", "@sendgrid/mcp@latest"],
+      "env": {
+        "SENDGRID_API_KEY": "${SENDGRID_API_KEY}"
+      }
+    },
+    "resend": {
+      "command": "npx",
+      "args": ["-y", "@resend/mcp@latest"],
+      "env": {
+        "RESEND_API_KEY": "${RESEND_API_KEY}",
+        "RESEND_EMAIL_FROM": "${RESEND_EMAIL_FROM}"
+      }
+    },
+    "slack": {
+      "command": "npx",
+      "args": ["-y", "@slack/mcp@latest"],
+      "env": {
+        "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
+        "SLACK_CHANNEL": "${SLACK_CHANNEL}"
+      }
+    },
+    "notion": {
+      "command": "npx",
+      "args": ["-y", "@notionhq/mcp@latest"],
+      "env": {
+        "NOTION_TOKEN": "${NOTION_TOKEN}",
+        "NOTION_DATABASE_ID": "${NOTION_DATABASE_ID}"
+      }
+    },
+    "linear": {
+      "command": "npx",
+      "args": ["-y", "@linear/mcp@latest"],
+      "env": {
+        "LINEAR_API_KEY": "${LINEAR_API_KEY}"
+      }
+    },
+    "airtable": {
+      "command": "npx",
+      "args": ["-y", "@airtable/mcp@latest"],
+      "env": {
+        "AIRTABLE_API_KEY": "${AIRTABLE_API_KEY}",
+        "AIRTABLE_BASE_ID": "${AIRTABLE_BASE_ID}"
+      }
+    },
+    "cloudinary": {
+      "command": "npx",
+      "args": ["-y", "@cloudinary/mcp@latest"],
+      "env": {
+        "CLOUDINARY_CLOUD_NAME": "${CLOUDINARY_CLOUD_NAME}",
+        "CLOUDINARY_API_KEY": "${CLOUDINARY_API_KEY}",
+        "CLOUDINARY_API_SECRET": "${CLOUDINARY_API_SECRET}"
+      }
+    },
+    "s3": {
+      "command": "npx",
+      "args": ["-y", "@aws-s3/mcp@latest"],
+      "env": {
+        "AWS_ACCESS_KEY_ID": "${AWS_ACCESS_KEY_ID}",
+        "AWS_SECRET_ACCESS_KEY": "${AWS_SECRET_ACCESS_KEY}",
+        "AWS_REGION": "${AWS_REGION}",
+        "S3_BUCKET": "${S3_BUCKET}"
+      }
+    },
+    "vercel": {
+      "command": "npx",
+      "args": ["-y", "@vercel/mcp@latest"],
+      "env": {
+        "VERCEL_API_TOKEN": "${VERCEL_API_TOKEN}",
+        "VERCEL_PROJECT_ID": "${VERCEL_PROJECT_ID}"
+      }
+    },
+    "docker": {
+      "command": "npx",
+      "args": ["-y", "@docker/mcp@latest"],
+      "env": {
+        "DOCKER_HOST": "${DOCKER_HOST}",
+        "DOCKER_TLS_VERIFY": "${DOCKER_TLS_VERIFY}"
+      }
+    },
+    "browser-tools": {
+      "command": "npx",
+      "args": ["-y", "@browserbase/mcp@latest"],
+      "env": {
+        "BROWSERBASE_API_KEY": "${BROWSERBASE_API_KEY}"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@microsoft/playwright-mcp@latest"]
+    },
+    "sentry": {
+      "command": "npx",
+      "args": ["-y", "@sentry/mcp@latest"],
+      "env": {
+        "SENTRY_AUTH_TOKEN": "${SENTRY_AUTH_TOKEN}",
+        "SENTRY_ORG": "${SENTRY_ORG}",
+        "SENTRY_PROJECT": "${SENTRY_PROJECT}"
+      }
+    },
+    "openai": {
+      "command": "npx",
+      "args": ["-y", "@openai/mcp@latest"],
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+      }
+    },
+    "anthropic": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp@latest"],
+      "env": {
+        "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}"
+      }
+    },
+     "context7": {
+       "command": "npx",
+       "args": ["-y", "@context7/mcp@latest"],
+       "env": {
+         "CONTEXT7_API_KEY": "${CONTEXT7_API_KEY}"
+       }
+     },
+     "clerk": {
+       "command": "npx",
+       "args": ["-y", "@clerk/clerk-mcp@latest"],
+       "env": {
+         "CLERK_API_KEY": "${CLERK_API_KEY}",
+         "CLERK_FRONTEND_API": "${CLERK_FRONTEND_API}"
+       }
+     },
+     "mongodb": {
+       "command": "npx",
+       "args": ["-y", "@mongodb/mcp@latest"],
+       "env": {
+         "MONGODB_URI": "${MONGODB_URI}"
+       }
+     },
+     "redis": {
+       "command": "npx",
+       "args": ["-y", "@redis/mcp@latest"],
+       "env": {
+         "REDIS_URL": "${REDIS_URL}"
+       }
+     },
+     "mysql": {
+       "command": "npx",
+       "args": ["-y", "@mysql/mcp@latest"],
+       "env": {
+         "MYSQL_CONNECTION_STRING": "${DATABASE_URL}"
+       }
+     },
+     "sqlite": {
+       "command": "npx",
+       "args": ["-y", "@sqlite/mcp@latest"],
+       "env": {
+         "SQLITE_DB_PATH": "${SQLITE_DB_PATH}"
+       }
+     },
+     "planetscale": {
+       "command": "npx",
+       "args": ["-y", "@planetscale/mcp@latest"],
+       "env": {
+         "PLANETSCALE_DATABASE": "${PLANETSCALE_DATABASE}",
+         "PLANETSCALE_USERNAME": "${PLANETSCALE_USERNAME}",
+         "PLANETSCALE_PASSWORD": "${PLANETSCALE_PASSWORD}"
+       }
+     },
+     "discord": {
+       "command": "npx",
+       "args": ["-y", "@discord/mcp@latest"],
+       "env": {
+         "DISCORD_BOT_TOKEN": "${DISCORD_BOT_TOKEN}",
+         "DISCORD_CHANNEL_ID": "${DISCORD_CHANNEL_ID}"
+       }
+     },
+     "twilio": {
+       "command": "npx",
+       "args": ["-y", "@twilio/mcp@latest"],
+       "env": {
+         "TWILIO_ACCOUNT_SID": "${TWILIO_ACCOUNT_SID}",
+         "TWILIO_AUTH_TOKEN": "${TWILIO_AUTH_TOKEN}"
+       }
+     },
+     "telegram": {
+       "command": "npx",
+       "args": ["-y", "@telegram/mcp@latest"],
+       "env": {
+         "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN}",
+         "TELEGRAM_CHAT_ID": "${TELEGRAM_CHAT_ID}"
+       }
+     },
+     "mailgun": {
+       "command": "npx",
+       "args": ["-y", "@mailgun/mcp@latest"],
+       "env": {
+         "MAILGUN_API_KEY": "${MAILGUN_API_KEY}",
+         "MAILGUN_DOMAIN": "${MAILGUN_DOMAIN}"
+       }
+     },
+     "paddle": {
+       "command": "npx",
+       "args": ["-y", "@paddle/mcp@latest"],
+       "env": {
+         "PADDLE_API_KEY": "${PADDLE_API_KEY}",
+         "PADDLE_WEBHOOK_SECRET": "${PADDLE_WEBHOOK_SECRET}"
+       }
+     },
+     "paypal": {
+       "command": "npx",
+       "args": ["-y", "@paypal/mcp@latest"],
+       "env": {
+         "PAYPAL_CLIENT_ID": "${PAYPAL_CLIENT_ID}",
+         "PAYPAL_CLIENT_SECRET": "${PAYPAL_CLIENT_SECRET}",
+         "PAYPAL_MODE": "${PAYPAL_MODE}"
+       }
+     },
+     "gocardless": {
+       "command": "npx",
+       "args": ["-y", "@gocardless/mcp@latest"],
+       "env": {
+         "GOCARDLESS_ACCESS_TOKEN": "${GOCARDLESS_ACCESS_TOKEN}",
+         "GOCARDLESS_ENVIRONMENT": "${GOCARDLESS_ENVIRONMENT}"
+       }
+     },
+     "netlify": {
+       "command": "npx",
+       "args": ["-y", "@netlify/mcp@latest"],
+       "env": {
+         "NETLIFY_AUTH_TOKEN": "${NETLIFY_AUTH_TOKEN}",
+         "NETLIFY_SITE_ID": "${NETLIFY_SITE_ID}"
+       }
+     },
+     "railway": {
+       "command": "npx",
+       "args": ["-y", "@railway/mcp@latest"],
+       "env": {
+         "RAILWAY_TOKEN": "${RAILWAY_TOKEN}"
+       }
+     },
+     "render": {
+       "command": "npx",
+       "args": ["-y", "@render/mcp@latest"],
+       "env": {
+         "RENDER_API_KEY": "${RENDER_API_KEY}"
+       }
+     },
+     "cloudflare": {
+       "command": "npx",
+       "args": ["-y", "@cloudflare/mcp@latest"],
+       "env": {
+         "CLOUDFLARE_API_TOKEN": "${CLOUDFLARE_API_TOKEN}",
+         "CLOUDFLARE_ACCOUNT_ID": "${CLOUDFLARE_ACCOUNT_ID}"
+       }
+     },
+     "aws": {
+       "command": "npx",
+       "args": ["-y", "@aws/mcp@latest"],
+       "env": {
+         "AWS_ACCESS_KEY_ID": "${AWS_ACCESS_KEY_ID}",
+         "AWS_SECRET_ACCESS_KEY": "${AWS_SECRET_ACCESS_KEY}",
+         "AWS_REGION": "${AWS_REGION}"
+       }
+     },
+     "google-cloud": {
+       "command": "npx",
+       "args": ["-y", "@google-cloud/mcp@latest"],
+       "env": {
+         "GOOGLE_CLOUD_PROJECT_ID": "${GOOGLE_CLOUD_PROJECT_ID}",
+         "GOOGLE_APPLICATION_CREDENTIALS": "${GOOGLE_APPLICATION_CREDENTIALS}"
+       }
+     },
+     "jira": {
+       "command": "npx",
+       "args": ["-y", "@jira/mcp@latest"],
+       "env": {
+         "JIRA_API_TOKEN": "${JIRA_API_TOKEN}",
+         "JIRA_INSTANCE_URL": "${JIRA_INSTANCE_URL}"
+       }
+     },
+     "asana": {
+       "command": "npx",
+       "args": ["-y", "@asana/mcp@latest"],
+       "env": {
+         "ASANA_PERSONAL_ACCESS_TOKEN": "${ASANA_PERSONAL_ACCESS_TOKEN}"
+       }
+     },
+     "clickup": {
+       "command": "npx",
+       "args": ["-y", "@clickup/mcp@latest"],
+       "env": {
+         "CLICKUP_API_TOKEN": "${CLICKUP_API_TOKEN}"
+       }
+     },
+     "gitlab": {
+       "command": "npx",
+       "args": ["-y", "@gitlab/mcp@latest"],
+       "env": {
+         "GITLAB_API_TOKEN": "${GITLAB_API_TOKEN}",
+         "GITLAB_BASE_URL": "${GITLAB_BASE_URL}"
+       }
+     },
+     "datadog": {
+       "command": "npx",
+       "args": ["-y", "@datadog/mcp@latest"],
+       "env": {
+         "DATADOG_API_KEY": "${DATADOG_API_KEY}",
+         "DATADOG_APP_KEY": "${DATADOG_APP_KEY}"
+       }
+     },
+     "newrelic": {
+       "command": "npx",
+       "args": ["-y", "@newrelic/mcp@latest"],
+       "env": {
+         "NEW_RELIC_API_KEY": "${NEW_RELIC_API_KEY}",
+         "NEW_RELIC_ACCOUNT_ID": "${NEW_RELIC_ACCOUNT_ID}"
+       }
+     },
+     "mixpanel": {
+       "command": "npx",
+       "args": ["-y", "@mixpanel/mcp@latest"],
+       "env": {
+         "MIXPANEL_TOKEN": "${MIXPANEL_TOKEN}",
+         "MIXPANEL_SECRET": "${MIXPANEL_SECRET}"
+       }
+     },
+     "amplitude": {
+       "command": "npx",
+       "args": ["-y", "@amplitude/mcp@latest"],
+       "env": {
+         "AMPLITUDE_API_KEY": "${AMPLITUDE_API_KEY}"
+       }
+     },
+     "algolia": {
+       "command": "npx",
+       "args": ["-y", "@algolia/mcp@latest"],
+       "env": {
+         "ALGOLIA_APP_ID": "${ALGOLIA_APP_ID}",
+         "ALGOLIA_ADMIN_API_KEY": "${ALGOLIA_ADMIN_API_KEY}"
+       }
+     },
+     "elasticsearch": {
+       "command": "npx",
+       "args": ["-y", "@elasticsearch/mcp@latest"],
+       "env": {
+         "ELASTICSEARCH_URL": "${ELASTICSEARCH_URL}",
+         "ELASTICSEARCH_USERNAME": "${ELASTICSEARCH_USERNAME}",
+         "ELASTICSEARCH_PASSWORD": "${ELASTICSEARCH_PASSWORD}"
+       }
+     },
+     "meilisearch": {
+       "command": "npx",
+       "args": ["-y", "@meilisearch/mcp@latest"],
+       "env": {
+         "MEILISEARCH_URL": "${MEILISEARCH_URL}",
+         "MEILISEARCH_MASTER_KEY": "${MEILISEARCH_MASTER_KEY}"
+       }
+     },
+     "contentful": {
+       "command": "npx",
+       "args": ["-y", "@contentful/mcp@latest"],
+       "env": {
+         "CONTENTFUL_SPACE_ID": "${CONTENTFUL_SPACE_ID}",
+         "CONTENTFUL_MANAGEMENT_TOKEN": "${CONTENTFUL_MANAGEMENT_TOKEN}"
+       }
+     },
+     "sanity": {
+       "command": "npx",
+       "args": ["-y", "@sanity/mcp@latest"],
+       "env": {
+         "SANITY_PROJECT_ID": "${SANITY_PROJECT_ID}",
+         "SANITY_TOKEN": "${SANITY_TOKEN}"
+       }
+     },
+     "strapi": {
+       "command": "npx",
+       "args": ["-y", "@strapi/mcp@latest"],
+       "env": {
+         "STRAPI_URL": "${STRAPI_URL}",
+         "STRAPI_TOKEN": "${STRAPI_TOKEN}"
+       }
+     },
+     "shopify": {
+       "command": "npx",
+       "args": ["-y", "@shopify/mcp@latest"],
+       "env": {
+         "SHOPIFY_STORE_URL": "${SHOPIFY_STORE_URL}",
+         "SHOPIFY_ACCESS_TOKEN": "${SHOPIFY_ACCESS_TOKEN}"
+       }
+     },
+     "kubernetes": {
+       "command": "npx",
+       "args": ["-y", "@kubernetes/mcp@latest"],
+       "env": {
+         "KUBECONFIG": "${KUBECONFIG}"
+       }
+     },
+     "terraform": {
+       "command": "npx",
+       "args": ["-y", "@terraform/mcp@latest"],
+       "env": {
+         "TERRAFORM_TOKEN": "${TERRAFORM_TOKEN}"
+       }
+     },
+     "filesystem": {
+       "command": "npx",
+       "args": ["-y", "@anthropic/mcp-server-filesystem@latest"],
+       "env": {
+         "ALLOWED_PATHS": "${ALLOWED_PATHS}"
+       }
+     },
+     "git": {
+       "command": "npx",
+       "args": ["-y", "@anthropic/mcp-server-git@latest"],
+       "env": {
+         "GIT_REPO_PATH": "${GIT_REPO_PATH}"
+       }
+     },
+     "brave-search": {
+       "command": "npx",
+       "args": ["-y", "@brave/search-mcp@latest"],
+       "env": {
+         "BRAVE_SEARCH_API_KEY": "${BRAVE_SEARCH_API_KEY}"
+       }
+     },
+     "figma": {
+       "command": "npx",
+       "args": ["-y", "@figma/mcp@latest"],
+       "env": {
+         "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+       }
+     },
+     "elevenlabs": {
+       "command": "npx",
+       "args": ["-y", "@elevenlabs/mcp@latest"],
+       "env": {
+         "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+       }
+     },
+     "deepgram": {
+       "command": "npx",
+       "args": ["-y", "@deepgram/mcp@latest"],
+       "env": {
+         "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+       }
+     },
+     "hubspot": {
+       "command": "npx",
+       "args": ["-y", "@hubspot/mcp@latest"],
+       "env": {
+         "HUBSPOT_API_KEY": "${HUBSPOT_API_KEY}"
+       }
+     },
+     "okta": {
+       "command": "npx",
+       "args": ["-y", "@okta/mcp@latest"],
+       "env": {
+         "OKTA_API_TOKEN": "${OKTA_API_TOKEN}",
+         "OKTA_ORG_URL": "${OKTA_ORG_URL}"
+       }
+     }
+   }
+ }

@@ -1,0 +1,26 @@
+# Markdown lint configuration
+# https://github.com/igorshubovych/markdownlint-cli
+
+# Default: all rules enabled
+# Customize as needed for Vibecoding docs
+
+# Allow multiple headings with same text (fine for small docs)
+MD024: false
+
+# Allow inline HTML (needed for some embeds)
+MD033: false
+
+# Allow long lines (we already wrap at 100, but some rules may differ)
+MD013: false
+
+# Require space after hash in heading
+MD018: true
+
+# No space after hash on closed Atlas
+MD019: true
+
+# Unordered list style
+MD004: true
+
+# Proper spacing around fences
+MD040: true
