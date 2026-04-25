@@ -1,124 +1,66 @@
-# Agent Instructions
+# AGENTS.md
 
-AI assistant for Vibecoding. Use knowledge graph + MCP tools.
+**System prompt for AI agents** - Execute, don't explain.
 
-## Read First
+---
 
-Read this file before any work.
+## Project
 
-## Steps (in order)
+| Attr | Value |
+|------|-------|
+| Name | Workbook |
+| Purpose | AI Agent Documentation System |
+| Stack | Markdown docs |
 
-1. Build graph: `graphify update .`
-2. Check `.memory/MEMORY.md`
-3. Query: `graphify query "?"` or Python API
-5. Edit files
-6. Log to `.memory/MEMORY.md`
-7. Rebuild graph if structure changed
+---
 
-Never skip step 1.
+## Graph
 
-## Graph Queries
+Knowledge graph: 79 nodes, 72 edges
+**Key concepts:** claude_agnostic_setup_proxy_go_main_go, app2, supabase
 
-### CLI
+---
+
+## Commands
+
 ```bash
-graphify update .            # Build/update
-graphify query "where is X?" # Ask
-graphify path A B            # Find path
-graphify explain FILE        # Explain
+# No build - markdown only
+ls *.md
+
+# Update graph (if needed)
+python3 autoupdate.py graph
 ```
 
-### Python
-```python
-import json, collections
-g = json.load(open('graphify-out/graph.json'))
-deg = collections.Counter()
-for e in g['links']:
-    deg[e['source']] += 1; deg[e['target']] += 1
-for nid, cnt in deg.most_common(10):
-    n = next(n for n in g['nodes'] if n['id'] == nid)
-    print(f'{cnt:3d} {n["path"]}')
-```
+---
 
-## MCP Tools
+## Files
 
-Check `.mcp.json`. Core MCPs:
+- *.code: 42 file(s)
+- *.unknown: 37 file(s)
 
-| MCP | Purpose |
-|-----|---------|
-| magic | Generate shadcn/ui components |
-| supabase | Database, SQL, migrations |
-| stripe | Payments, subscriptions |
-| clerk | Authentication snippets |
-| github | PRs, issues, repos |
-| sentry | Error tracking |
-| vercel | Deployment |
-| browser-tools | Browser automation |
-| playwright | E2E tests |
 
-Magic examples:
-```
-/magic component Button variant="primary"
-/magic page Dashboard with stats cards
-```
+---
 
-Log MCP: `**MCP**: magic, supabase, stripe` in MEMORY.
+## Rules
 
-## Decision Log
+- AGENTS.md loads first
+- Keep ≤120 lines
+- No duplication
+- One responsibility per file
 
-Template (`.memory/MEMORY.md`):
+---
 
-```markdown
-### {timestamp}
-
-**Task**: Description
-
-**Changes**: - `file` - Change
-
-**Reason**: Justification
-
-**Graph**: Before → After (e.g., 79→84 nodes)
-
-**Agent**: Model
-
-**Human**: Pending/Approved
-
-**MCP**: Tools (optional)
-```
-
-## Guardrails
+## Hard Constraints
 
 **Forbidden:**
-- Delete/edit MEMORY.md
-- Placeholders (TODO, FIXME)
-- Commit secrets
-- Bypass graph queries
-- Modify this file
-- **Exceed 120 lines** ⚠️
+- Placeholder text
+- Empty sections
+- Duplicated content
+- Bloated AGENTS.md
 
-**Ask first** (log to MEMORY):
-- Delete files, push, add deps, DB changes
+---
 
-## Output Format
+## Memory
 
-```
-✅ Task completed
-
-Files changed:
-- file (+N lines/-M lines)
-
-Graph: X→Y nodes, A→B edges (delta)
-
-MCP: magic, supabase
-
-Logged to .memory/MEMORY.md
-```
-
-## References
-
-- `WORKFLOWS.md` - Procedures
-- `STYLEGUIDE.md` - Conventions
-- `docs/MCP.md` - MCP guide
-- `docs/UI.md` - Frontend UI
-- `docs/FULLSTACK.md` - Full-stack
-- `docs/API.md` - Graphify API
-- `ENVIRONMENT.md` - Setup
+- Append to `/memory/MEMORY.md`
+- Log mistakes and fixes
