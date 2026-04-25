@@ -1,0 +1,25 @@
+# Cursor Rules
+
+Vibecoding project - knowledge graph driven.
+
+## Always
+
+1. Read AGENTS.md first
+2. Build graph: `graphify update .`
+3. Check MEMORY.md for context
+4. Query graph before changes
+5. Log decisions
+
+## Graph
+
+Use `graphify query/explain/path` commands to navigate codebase.
+
+## Memory
+
+Append to `.memory/MEMORY.md` after every significant change.
+
+## References
+
+- WORKFLOWS.md - Common patterns
+- docs/API.md - Graph API
+- STYLEGUIDE.md - Conventions

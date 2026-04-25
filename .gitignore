@@ -1,25 +1,43 @@
+# Environment
 .venv
 .env
+.env.local
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-*.db
-*.sqlite3
-*.log
-*.bak
-*.swp
-.DS_Store
-.idea/
-.vscode/
 *.egg-info/
 dist/
 build/
 *.egg
-*.whl               
-.venv/bin/Activate.ps1
-.graphify*
-graphify*
+*.whl
+
+# Graphify - generated knowledge graph (track config, ignore output)
+graphify-out/
+.graphify/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Workspace (working files - not tracked)
+workspace/
+
+# Agent-specific
 .claude
 .agents
-workspace
+
+# Database
+*.db
+*.sqlite3
